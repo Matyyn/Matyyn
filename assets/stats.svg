@@ -26,7 +26,7 @@
   <rect x="1" y="1" width="438" height="203" rx="12" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1.5" />
 
   <text x="22" y="32" class="title">Abdul Mateen's GitHub Stats</text>
-  <text x="22" y="48" class="subtitle">@Matyyn · Updated Dec 3, 2026</text>
+  <text x="22" y="48" class="subtitle">@Matyyn · Updated Dec 4, 2026</text>
   <line x1="22" y1="60" x2="418" y2="60" stroke="#334155" stroke-width="1" />
 
   <g transform="translate(22, 82)">
